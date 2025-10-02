@@ -1,0 +1,42 @@
+/* Css reset */
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+* {
+    Background-color: rgb(13, 90, 109);
+    color:white;
+}
+
+h1 {
+    text-align:center;
+    padding-bottom:10px;
+}
+
+form label {
+   font-style: italic;
+   margin-left: 10px;
+   font-weight: bold;
+
+}
+
+form input {
+    background-color: white;
+    color:black;
+    margin-bottom:10px;
+    border-radius: 5px;   
+}
+
+button {
+    background-color: rgb(13, 184, 13);
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(15, 233, 15);
+    font-style: italic;
+}
